@@ -1,0 +1,6 @@
+{
+  "name": "피치 마스터",
+  "description": "피파 감성의 박진감 넘치는 2.5D 7vs7 축구 게임 — 스루패스, 감아차기, 태클, 승부차기까지",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
